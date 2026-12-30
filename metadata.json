@@ -1,0 +1,6 @@
+{
+  "name": "plant it.",
+  "description": "Cultivating quiet spaces with rare flora and earthy vessels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
